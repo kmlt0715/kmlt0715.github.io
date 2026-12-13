@@ -234,6 +234,9 @@
   .webP { background: radial-gradient(360px 220px at 90% 100%, rgba(245,176,65,.18), transparent 70%), rgba(255,255,255,.015); }
   .moaP { background: radial-gradient(360px 220px at 90% 0%, rgba(139,124,255,.2), transparent 70%), rgba(255,255,255,.015); }
   .panel .btn { margin-top: 20px; }
+  .dlRow { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; position: relative; }
+  .dlRow .btn { margin-top: 0; }
+  .btn.off { opacity: .45; cursor: default; pointer-events: none; }
   .phoneNote { margin-top: 18px; padding: 12px 14px; border-radius: 12px; font-size: 13.5px; color: var(--sub); background: rgba(127,182,242,.07); border: 1px solid rgba(127,182,242,.22); line-height: 1.55; }
   .logout { background: none; border: 1px solid var(--line2); color: var(--sub); padding: 10px 16px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer; }
   .logout:hover { color: var(--txt); border-color: rgba(255,255,255,.35); }
@@ -302,11 +305,17 @@
       </article>
 
       <article class="card c-moa rv">
-        <div class="top"><span class="badge soon">◐ COMING SOON</span></div>
+        <div class="top"><span class="badge live">● LIVE</span><span class="cat">Web · Android · Windows</span></div>
         <h3 class="moaTitle">Moa</h3>
         <p class="moaSub">생각과 기록을 한곳에 모아요.</p>
-        <p>페이지 안의 페이지, 블록 편집, 사진과 할 일. 개인에서 가족, 팀까지 함께 쓰는 노트.</p>
-        <div class="chips"><span class="chip">📝 블록 편집</span><span class="chip">🏠 내 서버에 저장</span></div>
+        <p>페이지 안의 페이지, 블록 편집, 노션 같은 데이터베이스, 사진과 할 일·일정. 개인에서 가족, 팀까지 함께 쓰는 노트. Claude와 연결하면 말로 정리를 맡길 수도 있어요.</p>
+        <div class="chips"><span class="chip">📝 블록 편집</span><span class="chip">▦ 데이터베이스</span><span class="chip">👥 팀 공간</span><span class="chip">🤖 Claude 연결</span><span class="chip">🏠 내 서버에 저장</span></div>
+        <div class="dlRow">
+          <a class="btn" href="https://moa.mahalab.net/">🌐 웹에서 열기</a>
+          <a class="btn ghost" href="download/MoaSetup.exe" download>💻 Windows용 받기</a>
+          <span class="btn ghost off" aria-disabled="true">🍎 Mac용 · 아직 없음</span>
+        </div>
+        <p class="small">📱 안드로이드는 영스토어에서 설치 · Windows 10·11용 설치 파일을 열 때 'PC 보호' 창이 뜨면 <b>추가 정보 → 실행</b>을 눌러 주세요.</p>
       </article>
 
       <article class="card c-g1 rv">
@@ -375,7 +384,7 @@
   <div class="final rv">
     <div class="kicker">maha lab</div>
     <h2>오늘의 기록이<br>내일의 지도가 됩니다.</h2>
-    <p>초대 코드가 있나요? 지금 가입하고 Mapory부터 시작해 보세요. Moa는 곧 찾아옵니다.</p>
+    <p>초대 코드가 있나요? 지금 가입하고 Mapory와 Moa를 시작해 보세요.</p>
     <div class="cta" style="justify-content:center"><a class="btn" href="#join">초대 코드로 가입하기 →</a><a class="btn ghost" href="#login">로그인</a></div>
   </div>
 
@@ -465,9 +474,10 @@
       <a class="btn" id="maporyWeb" href="/map/">Mapory 열기 →</a>
     </div>
     <div class="panel moaP">
-      <span class="badge soon">◐ COMING SOON</span>
-      <h3>Moa</h3>
-      <p>생각과 기록을 한곳에 모아요. 준비가 되면 이곳에 열기 버튼이 생겨요.</p>
+      <span class="badge live">● LIVE</span>
+      <h3>📝 Moa</h3>
+      <p>생각과 기록을 한곳에 모아요. Moa는 따로 로그인해요(초대 코드로 가입).</p>
+      <div class="dlRow"><a class="btn" href="https://moa.mahalab.net/">Moa 열기 →</a><a class="btn ghost" href="download/MoaSetup.exe" download>💻 Windows용 받기</a><span class="btn ghost off" aria-disabled="true">🍎 Mac용 · 아직 없음</span></div>
     </div>
   </div>
 
