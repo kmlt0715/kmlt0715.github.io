@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>몽글 디펜스 — 귀여운 몬스터들이 몰려오는 타워 디펜스 · maha lab</title>
+<meta name="description" content="슬라임부터 바위 거인까지, 몽글몽글한 몬스터를 탑과 히어로로 막아요. 240 스테이지와 무한 모드, 3D 전장, 순위표.">
+<meta name="theme-color" content="#07090f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='48' font-size='44' text-anchor='middle'%3E🫧%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="apps.css">
+<style>
+  :root { --accent: #7EDC7E; --accent2: #7FC8FF; }
+  .stage { position: relative; width: 100%; max-width: 540px; height: 420px; }
+  .stage img { position: absolute; filter: drop-shadow(0 16px 20px rgba(0,0,0,.5)); }
+  .stage .castle { width: 46%; left: 2%; bottom: 8%; }
+  .stage .king { width: 34%; right: 4%; top: 6%; }
+  .stage .slime { width: 17%; right: 36%; bottom: 10%; }
+  .stage .hero1 { width: 18%; left: 44%; bottom: 24%; }
+  .stage .bat { width: 20%; right: 10%; bottom: 40%; }
+  .stage .tower { width: 15%; left: 6%; top: 0; }
+  .towers .char img { height: 190px; }
+  .grow { display: flex; align-items: flex-end; gap: 6px; justify-content: center; }
+  .grow img { height: 90px; width: auto; }
+  .grow img:nth-child(2) { height: 130px; } .grow img:nth-child(3) { height: 180px; }
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<nav><div class="wrap">
+  <a class="logo" href="../"><i></i><span>maha lab</span></a>
+  <div class="apps"><a href="mapory.html">Mapory</a><a href="moa.html">Moa</a><a class="on" href="mongle.html">몽글 디펜스</a><a href="siege.html">빛과 어둠의 전장</a><a href="store.html">영스토어</a></div>
+</div></nav>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <div class="meta"><span class="badge live">● LIVE</span><span>Android · Game</span><span>v3.1.1</span></div>
+      <h1>몽글<br><em>디펜스</em></h1>
+      <p class="tag">귀여운 몬스터들이 몰려오는 타워 디펜스.</p>
+      <p class="lead">말랑한 슬라임, 파닥이는 박쥐, 왕관을 쓴 슬라임 왕까지. 길을 따라 몰려오는 몬스터들을 탑과 히어로로 막아 성을 지켜요. 짧게, 자주, 기분 좋게.</p>
+      <div class="cta"><a class="btn" href="../#login">📱 영스토어에서 설치</a><a class="btn ghost" href="#chars">캐릭터 보기</a></div>
+    </div>
+    <div class="heroArt">
+      <div class="glow"></div>
+      <div class="stage">
+        <img class="castle" src="img/mongle/castle.png" alt="성">
+        <img class="tower" src="img/mongle/t_ARCHER_6.png" alt="궁수 탑">
+        <img class="hero1" src="img/mongle/h_KNIGHT.png" alt="기사 히어로">
+        <img class="king" src="img/mongle/e_KING_0.png" alt="슬라임 왕">
+        <img class="bat" src="img/mongle/e_BAT_0.png" alt="박쥐">
+        <img class="slime" src="img/mongle/e_SLIME_0.png" alt="슬라임">
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="kicker">How to play</div>
+    <h2>길목에 탑을 세우고,<br>히어로를 내보내요.</h2>
+    <div class="feats">
+      <div class="feat"><div class="ico">🗺️</div><h3>240 스테이지 + 무한 모드</h3><p>정해진 길을 지키는 '길' 맵과 탑으로 길을 만드는 '미로' 맵. 별을 모아 다음 세계를 열고, 무한 모드로 끝까지 버텨요.</p></div>
+      <div class="feat"><div class="ico">🏰</div><h3>탑 6종 · 7단계 성장</h3><p>단계를 올릴 때마다 탑이 더 크고 화려해져요. 하늘의 적, 갑옷 입은 적에 맞춰 골라 세워요.</p></div>
+      <div class="feat"><div class="ico">🦸</div><h3>히어로 5명</h3><p>성에서 나와 길을 따라 싸우며 적을 막아 세워요. 기사, 바바리안, 도적, 레인저, 마법사.</p></div>
+      <div class="feat"><div class="ico">🧪</div><h3>연구소</h3><p>모은 별로 탑과 히어로를 영구히 강하게 만들어요.</p></div>
+      <div class="feat"><div class="ico">🎥</div><h3>3D 전장 · 탑 시점</h3><p>세계마다 다른 풍경의 3D 전장. 탑 위에 올라가 1인칭으로 내려다볼 수도 있어요.</p></div>
+      <div class="feat"><div class="ico">🏆</div><h3>순위표 · 음악</h3><p>스테이지·별·무한·처치·히어로 순위표로 가족과 겨뤄요. 첫 화면·전투·보스 배경음악과 효과음도 있어요.</p></div>
+    </div>
+  </section>
+
+  <section id="chars">
+    <div class="kicker">Characters</div>
+    <h2>몽글몽글한<br>친구들과 적들.</h2>
+    <p class="secLead">모든 캐릭터는 maha lab이 직접 디자인한 오리지널이에요. 블렌더로 3D 모델을 만든 뒤 그림으로 구워서, 폰에서도 가볍게 움직여요.</p>
+
+    <h3 class="subH">👾 몬스터 <small>11종 · 보스 3종</small></h3>
+    <div class="chars">
+      <div class="char" style="--c:#7EDC7E"><img src="img/mongle/e_SLIME_0.png" alt=""><h4>슬라임</h4><p>가장 먼저 만나는 말랑한 친구. 느리지만 떼로 와요.</p></div>
+      <div class="char" style="--c:#B48CE8"><span class="chip fly">하늘</span><img src="img/mongle/e_BAT_0.png" alt=""><h4>박쥐</h4><p>빠르게 날아서 길을 무시해요. 대포로는 못 맞혀요.</p></div>
+      <div class="char" style="--c:#9CCC65"><img src="img/mongle/e_GOBLIN_0.png" alt=""><h4>고블린</h4><p>방패만큼은 아니어도 살짝 단단한 꼬마 전사.</p></div>
+      <div class="char" style="--c:#7FC8FF"><img src="img/mongle/e_SPLITTER_0.png" alt=""><h4>물방울 슬라임</h4><p>쓰러지면 꼬마 물방울로 나뉘어요.</p></div>
+      <div class="char" style="--c:#7FC8FF"><img src="img/mongle/e_MINI_0.png" alt=""><h4>꼬마 물방울</h4><p>작고 재빨라요. 놓치기 쉬워요.</p></div>
+      <div class="char" style="--c:#A5D66B"><img src="img/mongle/e_HEALER_0.png" alt=""><h4>주술사</h4><p>주변 몬스터를 치료해요. 먼저 노려요.</p></div>
+      <div class="char" style="--c:#D7DCE3"><img src="img/mongle/e_KNIGHT_0.png" alt=""><h4>해골 기사</h4><p>두꺼운 갑옷. 마법과 독이 잘 들어요.</p></div>
+      <div class="char" style="--c:#EDE7FF"><span class="chip fly">하늘</span><img src="img/mongle/e_GHOST_0.png" alt=""><h4>유령</h4><p>둥실둥실 빠르게 날아와요.</p></div>
+      <div class="char" style="--c:#FF8FB1"><span class="chip boss">보스</span><img src="img/mongle/e_KING_0.png" alt=""><h4>슬라임 왕</h4><p>왕관을 쓴 슬라임들의 왕.</p></div>
+      <div class="char" style="--c:#E06666"><span class="chip boss">보스 · 하늘</span><img src="img/mongle/e_DRAGON_0.png" alt=""><h4>아기 용</h4><p>하늘에서 오는 보스. 궁수 탑이 필요해요.</p></div>
+      <div class="char" style="--c:#9AA3B2"><span class="chip boss">보스</span><img src="img/mongle/e_GOLEM_0.png" alt=""><h4>바위 거인</h4><p>가장 단단한 보스. 느리지만 멈추지 않아요.</p></div>
+    </div>
+
+    <h3 class="subH">🦸 히어로 <small>5명</small></h3>
+    <div class="chars">
+      <div class="char" style="--c:#7FB6F2"><img src="img/mongle/h_KNIGHT.png" alt=""><h4>기사</h4><p>아주 튼튼해요. 적 셋을 한꺼번에 막아 세워요.</p></div>
+      <div class="char" style="--c:#E07A4C"><img src="img/mongle/h_BARBARIAN.png" alt=""><h4>바바리안</h4><p>도끼로 둘레의 적을 한꺼번에 내리쳐요.</p></div>
+      <div class="char" style="--c:#66BB6A"><img src="img/mongle/h_ROGUE.png" alt=""><h4>도적</h4><p>아주 빨라요. 가끔 급소를 찔러 큰 피해를 줘요.</p></div>
+      <div class="char" style="--c:#8D6E63"><img src="img/mongle/h_RANGER.png" alt=""><h4>레인저</h4><p>멀리서 활을 쏴요. 하늘의 적도 맞혀요.</p></div>
+      <div class="char" style="--c:#9B6BE0"><img src="img/mongle/h_MAGE.png" alt=""><h4>마법사</h4><p>터지는 마법으로 여럿을 맞혀요. 갑옷을 무시해요.</p></div>
+    </div>
+
+    <h3 class="subH">🏰 탑 <small>6종 · 마지막 7단계 모습</small></h3>
+    <div class="chars towers">
+      <div class="char" style="--c:#E0794C"><img src="img/mongle/t_ARCHER_6.png" alt=""><h4>궁수 탑</h4><p>빠르게 화살을 쏴요. 하늘의 적도 맞혀요.</p></div>
+      <div class="char" style="--c:#9B6BE0"><img src="img/mongle/t_MAGE_6.png" alt=""><h4>마법사 탑</h4><p>터지는 마법 구슬. 갑옷을 무시해요.</p></div>
+      <div class="char" style="--c:#5EC8F2"><img src="img/mongle/t_FROST_6.png" alt=""><h4>얼음 탑</h4><p>맞은 적들을 느리게 만들어요.</p></div>
+      <div class="char" style="--c:#5B6270"><img src="img/mongle/t_CANNON_6.png" alt=""><h4>대포 탑</h4><p>느리지만 크게 터져요. 하늘은 못 맞혀요.</p></div>
+      <div class="char" style="--c:#FFC83D"><img src="img/mongle/t_LIGHTNING_6.png" alt=""><h4>번개 탑</h4><p>번개가 여러 적에게 튀어요.</p></div>
+      <div class="char" style="--c:#7CCB3A"><img src="img/mongle/t_POISON_6.png" alt=""><h4>독 탑</h4><p>독 웅덩이로 계속 피해를 줘요. 갑옷을 무시해요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Making of</div>
+    <h2>2D 퍼즐에서<br>3D 전장까지.</h2>
+    <p class="secLead">작은 타워 디펜스로 시작해서, 가족이 "이것도 넣어 줘" 할 때마다 조금씩 커졌어요.</p>
+    <div class="shots" style="grid-template-columns:1fr 1.4fr;align-items:center">
+      <div class="char" style="--c:#E0794C;padding:26px"><div class="grow"><img src="img/mongle/t_ARCHER_0.png" alt="1단계"><img src="img/mongle/t_ARCHER_3.png" alt="4단계"><img src="img/mongle/t_ARCHER_6.png" alt="7단계"></div><p style="margin-top:14px">궁수 탑 1 → 4 → 7단계. 단계마다 직접 모델을 다시 만들었어요.</p></div>
+      <div class="tl">
+        <div class="it big"><div class="d">1.0</div><h4>길과 미로</h4><p>두 가지 맵, 스테이지와 무한 모드로 시작.</p></div>
+        <div class="it"><div class="d">2.0 – 2.2</div><h4>240 스테이지와 블렌더 캐릭터</h4><p>탑 6종, 적 11종, 연구소. 블렌더로 만든 3D 캐릭터·탑·장식 그림으로 바꿨어요.</p></div>
+        <div class="it big"><div class="d">2.3 – 2.5</div><h4>Three.js 3D 전장</h4><p>탑 1인칭 시점, 달리기 동작, 탑 7단계, 큰 나무와 바위 봉우리 배경.</p></div>
+        <div class="it"><div class="d">2.6 – 2.8</div><h4>히어로 · 첫 화면 · 소리</h4><p>히어로 5명, 히어로 대 적 군단 대표 그림과 새 로고, 배경음악과 효과음.</p></div>
+        <div class="it"><div class="d">3.0</div><h4>순위표</h4><p>스테이지·별·무한·처치·히어로 순위로 가족과 겨뤄요.</p></div>
+        <div class="it"><div class="d">3.1 → 3.1.1</div><h4>다시 몽글하게</h4><p>다크 판타지 몬스터를 시험했다가 원래의 몽글한 캐릭터로 되돌렸어요. 다크 판타지 친구들은 새 게임 「빛과 어둠의 전장」으로 떠났어요.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Built with</div>
+    <h2>만든 방법</h2>
+    <div class="stack"><span><b>게임</b>Kotlin · Jetpack Compose</span><span><b>3D 전장</b>Three.js</span><span><b>캐릭터</b>Blender로 직접 모델링</span><span><b>순위표</b>Supabase</span><span><b>배포</b>GitHub Actions → 영스토어</span></div>
+  </section>
+
+  <section>
+    <div class="kicker">More from maha lab</div>
+    <h2>다른 제품</h2>
+    <div class="others">
+      <a href="mapory.html"><div class="e">🗺️</div><b>Mapory</b><span>안개가 걷히는 지도 일기장</span></a>
+      <a href="moa.html"><div class="e">📝</div><b>Moa</b><span>생각과 기록을 한곳에 모아요</span></a>
+      <a href="siege.html"><div class="e">⚔️</div><b>빛과 어둠의 전장</b><span>3D 공성전</span></a>
+      <a href="store.html"><div class="e">📦</div><b>영스토어</b><span>가족 앱스토어</span></a>
+    </div>
+  </section>
+
+  <footer><span>© 2026 maha lab</span><a href="../">← maha lab 홈으로</a></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>영스토어 — maha lab의 작은 앱스토어 · maha lab</title>
+<meta name="description" content="maha lab의 앱을 가족이 받고 업데이트하는 작은 앱스토어. 코드를 올리면 몇 분 안에 폰에 새 버전이 도착해요.">
+<meta name="theme-color" content="#07090f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='48' font-size='44' text-anchor='middle'%3E📦%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="apps.css">
+<style>
+  :root { --accent: #7FB6F2; --accent2: #8B7CFF; }
+  .phone { position: relative; z-index: 1; width: 290px; border-radius: 42px; padding: 12px; background: #1a1f2b; border: 1px solid rgba(255,255,255,.12);
+    box-shadow: 0 40px 90px rgba(0,0,0,.6), inset 0 0 0 2px rgba(255,255,255,.04); }
+  .scr { border-radius: 32px; background: #10141d; overflow: hidden; padding: 18px 16px 12px; min-height: 540px; display: flex; flex-direction: column; }
+  .scr .top { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 10.5px; color: var(--dim); margin-bottom: 12px; }
+  .scr h5 { margin: 2px 0 2px; font-size: 24px; letter-spacing: -0.03em; }
+  .scr .sub { color: var(--sub); font-size: 12px; margin-bottom: 14px; }
+  .feature { border-radius: 20px; padding: 16px; background: linear-gradient(135deg, #2a2256, #1a3554); margin-bottom: 14px; }
+  .feature small { font-family: var(--mono); font-size: 10px; color: var(--accent); }
+  .feature b { display: block; font-size: 16px; margin: 4px 0 2px; }
+  .feature span { font-size: 12px; color: var(--sub); }
+  .row { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+  .row .ic { width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; font-size: 21px; flex: none; }
+  .row .nm { flex: 1; min-width: 0; font-size: 13.5px; font-weight: 700; }
+  .row .nm small { display: block; font-weight: 400; color: var(--dim); font-size: 11px; }
+  .row .get { font-size: 11.5px; font-weight: 800; padding: 6px 12px; border-radius: 999px; background: rgba(127,182,242,.16); color: var(--accent); }
+  .row .get.up { background: var(--accent); color: #0b0d12; }
+  .tabs { margin-top: auto; display: flex; justify-content: space-around; padding-top: 10px; font-size: 11px; color: var(--dim); text-align: center; }
+  .tabs span.on { color: var(--accent); font-weight: 700; }
+  .tabs i { display: block; font-style: normal; font-size: 17px; }
+  .pipe { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; position: relative; }
+  .pipe div { text-align: center; padding: 0 10px; position: relative; }
+  .pipe div:not(:last-child)::after { content: "→"; position: absolute; right: -8px; top: 22px; color: var(--accent); font-size: 20px; }
+  .pipe .ic { width: 64px; height: 64px; margin: 0 auto 12px; border-radius: 20px; display: grid; place-items: center; font-size: 30px; background: rgba(127,182,242,.1); border: 1px solid rgba(127,182,242,.3); }
+  .pipe h4 { margin: 0 0 4px; font-size: 16px; }
+  .pipe p { margin: 0; color: var(--sub); font-size: 13.5px; }
+  @media (max-width: 760px) { .pipe { grid-template-columns: 1fr 1fr; gap: 24px; } .pipe div::after { display: none; } }
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<nav><div class="wrap">
+  <a class="logo" href="../"><i></i><span>maha lab</span></a>
+  <div class="apps"><a href="mapory.html">Mapory</a><a href="moa.html">Moa</a><a href="mongle.html">몽글 디펜스</a><a href="siege.html">빛과 어둠의 전장</a><a class="on" href="store.html">영스토어</a></div>
+</div></nav>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <div class="meta"><span class="badge priv">◆ INVITE ONLY</span><span>Android · Platform</span><span>v1.6</span></div>
+      <h1><em>영스토어</em></h1>
+      <p class="tag">maha lab의 앱을 받는 작은 앱스토어.</p>
+      <p class="lead">가족과 지인을 위해 만든 앱들을 한곳에서 받고, 새 버전이 나오면 바로 업데이트해요. 코드를 고쳐 올리면 몇 분 뒤 폰에 "업데이트가 있어요" 알림이 도착해요.</p>
+      <div class="cta"><a class="btn" href="../#join">초대 코드로 가입하기 →</a><a class="btn ghost" href="../#login">로그인하고 받기</a></div>
+      <p class="note">가입하고 로그인하면 내 연구실 화면에서 영스토어 설치 파일을 받을 수 있어요. 안드로이드 전용이에요.</p>
+    </div>
+    <div class="heroArt">
+      <div class="glow"></div>
+      <div class="phone"><div class="scr">
+        <div class="top"><span>9:41</span><span>● ● ●</span></div>
+        <h5>투데이</h5><div class="sub">12월 13일 · 새 소식 2개</div>
+        <div class="feature"><small>NEW</small><b>Moa가 나왔어요</b><span>생각과 기록을 한곳에 모아요</span></div>
+        <div class="row"><div class="ic" style="background:#2b2412">🗺️</div><div class="nm">Mapory<small>지도 일기장 · 0.58</small></div><span class="get up">업데이트</span></div>
+        <div class="row"><div class="ic" style="background:linear-gradient(135deg,#7B5CFF,#4FB4FF);color:#fff;font-weight:800">M</div><div class="nm">Moa<small>노트 · 0.2</small></div><span class="get">받기</span></div>
+        <div class="row"><div class="ic" style="background:#16301f">🫧</div><div class="nm">몽글 디펜스<small>게임 · 3.1.1</small></div><span class="get">열기</span></div>
+        <div class="row"><div class="ic" style="background:#2e1518">⚔️</div><div class="nm">빛과 어둠의 전장<small>게임 · 0.8</small></div><span class="get">받기</span></div>
+        <div class="tabs"><span class="on"><i>☀️</i>투데이</span><span><i>▦</i>앱</span><span><i>⬇️</i>업데이트</span></div>
+      </div></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="kicker">Features</div>
+    <h2>작지만<br>진짜 앱스토어.</h2>
+    <div class="feats">
+      <div class="feat"><div class="ico">☀️</div><h3>투데이 · 앱 · 업데이트</h3><p>새 소식을 보는 투데이, 모든 앱을 보는 앱, 새 버전을 모아 보는 업데이트. 세 개의 탭이면 충분해요.</p></div>
+      <div class="feat"><div class="ico">📄</div><h3>앱 자세히</h3><p>앱마다 소개, 카테고리, 연령, 버전, 크기, 무엇이 바뀌었는지를 한 화면에.</p></div>
+      <div class="feat"><div class="ico">🔔</div><h3>새 버전 알림</h3><p>업데이트가 나오면 알려 주고, 눌러서 바로 설치해요. 바뀐 내용도 함께 보여요.</p></div>
+      <div class="feat"><div class="ico">🎟️</div><h3>초대 코드 가입</h3><p>초대 코드가 있으면 앱 안에서 스스로 가입해요. 관리자는 초대 코드를 만들고 관리할 수 있어요.</p></div>
+      <div class="feat"><div class="ico">🛡️</div><h3>친절한 설치 안내</h3><p>폰의 자동 차단에 막히면 이유를 알려 주고, 필요한 설정 화면을 바로 열어 줘요.</p></div>
+      <div class="feat"><div class="ico">🌙</div><h3>다크 모드</h3><p>밝은 화면과 어두운 화면 모두. 폰 설정을 그대로 따라가요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">How it works</div>
+    <h2>코드를 올리면,<br>몇 분 뒤 폰으로.</h2>
+    <p class="secLead">maha lab의 모든 앱은 한 저장소에 있어요. 바뀐 앱만 골라 자동으로 만들고, 영스토어에 올려요.</p>
+    <div class="pipe">
+      <div><div class="ic">✍️</div><h4>고치기</h4><p>앱을 고치고 버전 번호를 올려요.</p></div>
+      <div><div class="ic">⚙️</div><h4>자동 빌드</h4><p>GitHub Actions가 바뀐 앱만 골라 만들어요.</p></div>
+      <div><div class="ic">📦</div><h4>영스토어에 올리기</h4><p>새 설치 파일과 바뀐 내용을 스토어에 등록해요.</p></div>
+      <div><div class="ic">📱</div><h4>폰에 알림</h4><p>가족 폰에 업데이트가 떠요. 눌러서 설치하면 끝.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Making of</div>
+    <h2>"앱 어떻게 받아?"에서<br>시작했어요.</h2>
+    <p class="secLead">설치 파일을 메신저로 보내는 대신, 가족이 알아서 받고 업데이트할 수 있는 곳이 필요했어요.</p>
+    <div class="tl">
+      <div class="it big"><div class="d">2026.11.27</div><h4>내 앱스토어</h4><p>빌드가 끝나면 자동으로 스토어에 올라가는 첫 버전. 같은 날 투데이·앱·업데이트 탭과 다크 모드로 새 단장했어요.</p></div>
+      <div class="it"><div class="d">2026.11.28</div><h4>영스토어라는 이름</h4><p>새 이름과 새 아이콘. 자동 차단에 막혔을 때 안내하는 화면도 더했어요.</p></div>
+      <div class="it big"><div class="d">2026.11.29</div><h4>1.6 — 초대 코드</h4><p>초대 코드로 스스로 가입하고, 관리자가 초대 코드를 관리하는 화면.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Built with</div>
+    <h2>만든 방법</h2>
+    <div class="stack"><span><b>앱</b>Kotlin · Jetpack Compose</span><span><b>계정·목록</b>Supabase</span><span><b>빌드</b>GitHub Actions</span><span><b>설치</b>Android PackageInstaller</span></div>
+  </section>
+
+  <section>
+    <div class="kicker">More from maha lab</div>
+    <h2>다른 제품</h2>
+    <div class="others">
+      <a href="mapory.html"><div class="e">🗺️</div><b>Mapory</b><span>안개가 걷히는 지도 일기장</span></a>
+      <a href="moa.html"><div class="e">📝</div><b>Moa</b><span>생각과 기록을 한곳에 모아요</span></a>
+      <a href="mongle.html"><div class="e">🫧</div><b>몽글 디펜스</b><span>귀여운 타워 디펜스</span></a>
+      <a href="siege.html"><div class="e">⚔️</div><b>빛과 어둠의 전장</b><span>3D 공성전</span></a>
+    </div>
+  </section>
+
+  <footer><span>© 2026 maha lab</span><a href="../">← maha lab 홈으로</a></footer>
+</main>
+</body>
+</html>

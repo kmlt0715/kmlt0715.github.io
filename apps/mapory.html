@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapory — 다녀간 길만큼 안개가 걷히는 지도 일기장 · maha lab</title>
+<meta name="description" content="GPS로 하루를 기록하면 지도의 안개가 걷혀요. 지구본, 여정 영상, 걸음과 건강, 친구와 함께 기록하기까지.">
+<meta name="theme-color" content="#07090f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307090f'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%23F5B041' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="apps.css">
+<style>
+  :root { --accent: #F5B041; --accent2: #FF7A59; }
+  .fogArt { width: 100%; max-width: 520px; aspect-ratio: 1; position: relative; }
+  .fogArt svg { width: 100%; height: 100%; }
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<nav><div class="wrap">
+  <a class="logo" href="../"><i></i><span>maha lab</span></a>
+  <div class="apps"><a class="on" href="mapory.html">Mapory</a><a href="moa.html">Moa</a><a href="mongle.html">몽글 디펜스</a><a href="siege.html">빛과 어둠의 전장</a><a href="store.html">영스토어</a></div>
+</div></nav>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <div class="meta"><span class="badge live">● LIVE</span><span>Android · Web</span><span>v0.58</span></div>
+      <h1><em>Mapory</em></h1>
+      <p class="tag">다녀간 길만큼 안개가 걷히는 지도 일기장.</p>
+      <p class="lead">처음엔 온 세상이 안개에 덮여 있어요. 폰을 들고 다니기만 하면 지나간 길이 밝혀지고, 하루하루가 지도 위의 기억으로 쌓여요. 지구본을 돌려 내가 밝힌 세상을 보고, 지나온 여정을 영상으로 다시 떠나 보세요.</p>
+      <div class="cta">
+        <a class="btn" href="../#login">📱 영스토어에서 설치</a>
+        <a class="btn ghost" href="../map/">💻 홈페이지에서 보기</a>
+        <a class="btn ghost" href="../map/?demo">예시로 둘러보기</a>
+      </div>
+      <p class="note">초대받은 분만 가입할 수 있어요. 안드로이드 폰에서 기록하고, PC에서는 홈페이지로 크게 봐요.</p>
+    </div>
+    <div class="heroArt">
+      <div class="glow"></div>
+      <div class="fogArt">
+        <svg viewBox="0 0 400 400" aria-hidden="true">
+          <defs>
+            <radialGradient id="g" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#1b2a3f"/><stop offset="1" stop-color="#0a0f18"/></radialGradient>
+            <filter id="b"><feGaussianBlur stdDeviation="9"/></filter>
+            <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#F5B041"/><stop offset="1" stop-color="#FF7A59"/></linearGradient>
+            <mask id="m"><rect width="400" height="400" fill="white"/><path d="M40 330 C 110 260, 150 320, 200 240 S 280 120, 320 160 S 370 90, 380 60" stroke="black" stroke-width="54" fill="none" stroke-linecap="round" filter="url(#b)"/><circle cx="200" cy="240" r="46" fill="black" filter="url(#b)"/></mask>
+          </defs>
+          <circle cx="200" cy="200" r="180" fill="url(#g)"/>
+          <g opacity=".5" stroke="#2c3e57" stroke-width="1"><path d="M20 200h360M200 20v360M60 110h280M60 290h280M110 60v280M290 60v280"/></g>
+          <circle cx="200" cy="200" r="180" fill="#cfd6e2" opacity=".2" mask="url(#m)"/>
+          <path d="M40 330 C 110 260, 150 320, 200 240 S 280 120, 320 160 S 370 90, 380 60" fill="none" stroke="url(#l)" stroke-width="16" stroke-linecap="round" filter="url(#b)" opacity=".55"/>
+          <path d="M40 330 C 110 260, 150 320, 200 240 S 280 120, 320 160 S 370 90, 380 60" fill="none" stroke="#FFE7A8" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="320" cy="160" r="7" fill="#fff"/><circle cx="320" cy="160" r="18" fill="#F5B041" opacity=".3"/>
+          <g font-size="22"><text x="190" y="228">📷</text><text x="84" y="300">☕</text></g>
+          <circle cx="200" cy="200" r="180" fill="none" stroke="rgba(255,255,255,.14)"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="kicker">Features</div>
+    <h2>걷기만 해도<br>지도가 일기가 돼요.</h2>
+    <p class="secLead">따로 무엇을 적지 않아도 괜찮아요. Mapory가 조용히 길을 기록하고, 사진과 걸음과 함께 하루를 정리해 줘요.</p>
+    <div class="feats">
+      <div class="feat wide"><div class="ico">🌫️</div><h3>안개 지도와 동네 색칠</h3><p>지나간 길만큼 안개가 걷혀요. 자주 간 동네는 색이 진해지고, 처음 가 본 곳에서는 "새로운 곳" 알림이 와요. 몇 번 가 봤는지, 동네를 얼마나 정복했는지 지도에서 바로 보여요.</p></div>
+      <div class="feat"><div class="ico">🌍</div><h3>지구본 · 낮과 밤</h3><p>지도를 끝까지 줄이면 지구본이 돼요. 지금 시각의 낮과 밤 위에 내가 밝힌 곳이 반짝여요.</p></div>
+      <div class="feat"><div class="ico">🎬</div><h3>여정 영상</h3><p>하루, 한 달, 한 해의 길을 영상으로 다시 달려요. 3D 지형 위를 드론처럼 날아가며 고화질로 저장해요.</p></div>
+      <div class="feat"><div class="ico">📷</div><h3>추억</h3><p>그 자리에서 사진·영상을 찍어 남기고, 추억 달력에서 그날의 여정을 다시 봐요. "1년 전 오늘"도 알려 줘요.</p></div>
+      <div class="feat"><div class="ico">👟</div><h3>걸음 · 건강</h3><p>삼성 헬스와 Health Connect의 걸음 수, 운동, 칼로리를 함께 기록하고 헬스체크로 한눈에 봐요.</p></div>
+      <div class="feat"><div class="ico">👥</div><h3>함께 기록하기</h3><p>친구·가족과 그룹 지도를 만들고 멤버별 색으로 길과 걸음 수를 함께 봐요. 공유할 요일도 고를 수 있어요.</p></div>
+      <div class="feat"><div class="ico">📊</div><h3>통계 · 우주 여행</h3><p>나라 → 지역 → 시군구로 눌러 보는 통계. 지금까지 움직인 거리로 달과 행성까지 얼마나 왔는지 알려 줘요.</p></div>
+      <div class="feat"><div class="ico">🏅</div><h3>배지 · 결산 · 위젯</h3><p>배지를 모으고, 결산 카드로 한 해를 돌아봐요. 홈 화면 위젯으로 오늘 기록을 바로 확인해요.</p></div>
+      <div class="feat wide"><div class="ico">🔋</div><h3>배터리를 아끼는 기록</h3><p>5분 동안 움직임이 없으면 GPS를 쉬고, 다시 움직이면 이어서 기록해요. 실내에서 위치가 튀어도 "머문 자리"를 기준으로 판단해서 하루 종일 켜 둬도 부담이 적어요.</p></div>
+      <div class="feat"><div class="ico">🔒</div><h3>내 기록은 나만</h3><p>원본 사진·영상은 폰에 그대로 두고, 사본만 내 계정에 올려요. 로그인한 나만 볼 수 있어요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">On the web</div>
+    <h2>큰 화면에서는<br>홈페이지로.</h2>
+    <p class="secLead">폰에서 기록한 길은 6시간마다(또는 "지금 동기화"로) 홈페이지에 올라가요. PC에서 지도를 크게 보고, 포스터 지도와 결산 책을 만들고, 구글 타임라인이나 옛 사진 위치도 불러올 수 있어요.</p>
+    <div class="shot"><div class="bar"><i></i><i></i><i></i><span>mahalab.net/map — 우주 여행 (예시 데이터)</span></div><img src="img/shots/mapory_space.jpg" alt="Mapory 홈페이지의 우주 여행 화면: 지구 0.04바퀴, 달까지 0.38%" loading="lazy"></div>
+    <p class="cap">지금까지 움직인 거리를 지구 둘레, 달, 행성까지의 거리와 비교해 보여 줘요. 마라톤 몇 번, 라면 몇 그릇만큼 걸었는지도요.</p>
+  </section>
+
+  <section>
+    <div class="kicker">Making of</div>
+    <h2>한 달 동안,<br>매일 고쳤어요.</h2>
+    <p class="secLead">만든 사람이 첫 번째 사용자예요. 직접 들고 다니며 불편한 점을 그날 고쳤고, 그렇게 50번 넘게 업데이트했어요.</p>
+    <div class="tl">
+      <div class="it big"><div class="d">2026.11.15</div><h4>첫 버전 — 안개 지도</h4><p>안개 지도, 흔적 기록, 추억, 기간 보기, 통계. 우주에서 본 지구가 현재 위치로 확대되는 시작 화면과 삼성 헬스 연동도 첫날 들어갔어요.</p></div>
+      <div class="it"><div class="d">2026.11.16</div><h4>배지 · 위젯 · 속도</h4><p>배지, 새로운 곳 알림, 1년 전 오늘, 결산 카드, 동네 정복 지도, 홈 화면 위젯, 이동 수단별 속도.</p></div>
+      <div class="it big"><div class="d">2026.11.21</div><h4>홈페이지와 여정 영상</h4><p>Supabase로 홈페이지와 동기화하고, 갤러리의 옛 사진 위치를 지도에 표시. 길을 영상으로 다시 보는 여정 영상이 생겼어요.</p></div>
+      <div class="it"><div class="d">2026.11.26 – 28</div><h4>통계 깊게, 영상은 3D로</h4><p>나라 → 지역 → 시군구 통계, 헬스체크, 우주 여행. 여정 영상은 3D 지형과 드론 카메라로, 높이 기록도 더했어요.</p></div>
+      <div class="it"><div class="d">2026.12.02</div><h4>0.50 — 흔들림 없는 지도</h4><p>안개와 길, 동네 색칠을 지도 속 그림으로 붙여 지도와 한 몸처럼 움직이게 다듬었어요. 걸음 수 중복 집계도 바로잡았어요.</p></div>
+      <div class="it big"><div class="d">2026.12.10</div><h4>0.55 — 지구본</h4><p>끝까지 줄이면 지구본으로. 지금 시각의 낮과 밤, 내 위치를 지구 위에 보여 줘요.</p></div>
+      <div class="it big"><div class="d">2026.12.12</div><h4>0.58 — 함께 기록하기</h4><p>친구와 그룹 지도를 만들고, 공유할 요일을 골라요. 홈페이지도 mahalab.net/map 으로 이사했어요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Built with</div>
+    <h2>만든 방법</h2>
+    <div class="stack"><span><b>앱</b>Kotlin · Jetpack Compose</span><span><b>지도</b>MapLibre</span><span><b>건강</b>Health Connect · 삼성 헬스</span><span><b>동기화</b>Supabase</span><span><b>홈페이지</b>HTML · JavaScript · GitHub Pages</span><span><b>배포</b>GitHub Actions → 영스토어</span></div>
+  </section>
+
+  <section>
+    <div class="kicker">More from maha lab</div>
+    <h2>다른 제품</h2>
+    <div class="others">
+      <a href="moa.html"><div class="e">📝</div><b>Moa</b><span>생각과 기록을 한곳에 모아요</span></a>
+      <a href="mongle.html"><div class="e">🫧</div><b>몽글 디펜스</b><span>귀여운 타워 디펜스</span></a>
+      <a href="siege.html"><div class="e">⚔️</div><b>빛과 어둠의 전장</b><span>3D 공성전</span></a>
+      <a href="store.html"><div class="e">📦</div><b>영스토어</b><span>가족 앱스토어</span></a>
+    </div>
+  </section>
+
+  <footer><span>© 2026 maha lab</span><a href="../">← maha lab 홈으로</a></footer>
+</main>
+</body>
+</html>

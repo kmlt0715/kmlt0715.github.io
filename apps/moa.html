@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moa — 생각과 기록을 한곳에 모아요 · maha lab</title>
+<meta name="description" content="블록 편집, 노션 같은 데이터베이스, 할 일과 캘린더, 팀 공간, Claude 연결까지. 집에 있는 서버에 저장하는 노트.">
+<meta name="theme-color" content="#07090f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%237B5CFF'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="apps.css">
+<style>
+  :root { --accent: #8B7CFF; --accent2: #4FB4FF; }
+  .moaLogo { width: 150px; height: 150px; border-radius: 40px; background: linear-gradient(135deg, #7B5CFF, #4FB4FF); display: grid; place-items: center;
+    font-size: 84px; font-weight: 850; color: #fff; box-shadow: 0 30px 80px rgba(123,92,255,.45), inset 0 1px 0 rgba(255,255,255,.4); position: relative; z-index: 1; }
+  .float { position: absolute; z-index: 2; padding: 10px 14px; border-radius: 14px; font-size: 13.5px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); white-space: nowrap; }
+  .f1 { top: 14%; left: 4%; } .f2 { top: 22%; right: 2%; } .f3 { bottom: 20%; left: 0; } .f4 { bottom: 10%; right: 8%; }
+  .views { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .views span { font-size: 13px; padding: 6px 12px; border-radius: 999px; background: rgba(139,124,255,.12); border: 1px solid rgba(139,124,255,.3); }
+  .claude { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .chat { border: 1px solid var(--line2); border-radius: 22px; padding: 20px; background: rgba(255,255,255,.02); display: flex; flex-direction: column; gap: 10px; }
+  .bub { max-width: 88%; padding: 11px 14px; border-radius: 16px; font-size: 14.5px; line-height: 1.5; }
+  .bub.me { align-self: flex-end; background: var(--txt); color: #0b0d12; border-bottom-right-radius: 4px; }
+  .bub.ai { background: rgba(139,124,255,.14); border: 1px solid rgba(139,124,255,.3); border-bottom-left-radius: 4px; }
+  .bub.ai small { display: block; font-family: var(--mono); font-size: 11px; color: var(--accent); margin-bottom: 4px; }
+  .tools { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .tools li { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; background: rgba(255,255,255,.02); font-size: 14.5px; }
+  .tools li b { margin-right: 6px; }
+  .tools li span { color: var(--sub); }
+  @media (max-width: 900px) { .claude { grid-template-columns: 1fr; } .float { font-size: 12px; } }
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<nav><div class="wrap">
+  <a class="logo" href="../"><i></i><span>maha lab</span></a>
+  <div class="apps"><a href="mapory.html">Mapory</a><a class="on" href="moa.html">Moa</a><a href="mongle.html">몽글 디펜스</a><a href="siege.html">빛과 어둠의 전장</a><a href="store.html">영스토어</a></div>
+</div></nav>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <div class="meta"><span class="badge live">● LIVE</span><span>Web · Android · Windows</span></div>
+      <h1><em>Moa</em></h1>
+      <p class="tag">생각과 기록을 한곳에 모아요.</p>
+      <p class="lead">메모와 일기, 할 일과 일정, 정리해 두고 싶은 모든 것. 페이지 안에 페이지를 만들고, 노션처럼 데이터베이스로 정리하고, 가족이나 팀과 공간을 나눠 함께 써요. 자료는 집에 있는 작은 서버에 저장돼요.</p>
+      <div class="cta">
+        <a class="btn" href="https://moa.mahalab.net/">🌐 웹에서 열기</a>
+        <a class="btn ghost" href="../download/MoaSetup.exe" download>💻 Windows용 받기</a>
+        <span class="btn ghost off">🍎 Mac용 · 아직 없음</span>
+      </div>
+      <p class="note">📱 안드로이드는 영스토어에서 설치 · Moa는 초대 코드로 가입해요 · Windows 설치 파일을 열 때 'PC 보호' 창이 뜨면 추가 정보 → 실행</p>
+    </div>
+    <div class="heroArt">
+      <div class="glow"></div>
+      <div class="moaLogo">M</div>
+      <div class="float f1">📝 오늘의 회의 메모</div>
+      <div class="float f2">▦ 읽을 책 · 12개</div>
+      <div class="float f3">✅ 병원 예약 · 금요일</div>
+      <div class="float f4">🤖 Claude가 정리했어요</div>
+    </div>
+  </div>
+
+  <section>
+    <div class="kicker">Features</div>
+    <h2>적고, 정리하고,<br>함께 써요.</h2>
+    <p class="secLead">빈 페이지에서 시작해 필요한 만큼만 구조를 더해요. 처음엔 메모장처럼, 익숙해지면 나만의 작업 공간처럼.</p>
+    <div class="feats">
+      <div class="feat"><div class="ico">📝</div><h3>블록 편집</h3><p>제목, 목록, 체크리스트, 인용, 표, 코드, 사진을 블록으로 쌓아요. '/'만 누르면 골라 넣을 수 있어요.</p></div>
+      <div class="feat"><div class="ico">🗂️</div><h3>페이지 안의 페이지</h3><p>페이지 아래에 페이지를 얼마든지. 왼쪽 목록에서 접고 펼치며 내 자료를 나무처럼 정리해요.</p></div>
+      <div class="feat"><div class="ico">✅</div><h3>할 일 · 캘린더</h3><p>마감일이 있는 할 일과 하루 종일·시간 일정을 한 달 달력에서 함께 봐요.</p></div>
+      <div class="feat wide"><div class="ico">▦</div><h3>노션 같은 데이터베이스</h3><p>글·숫자·선택·상태·날짜·사람·파일·체크박스·링크부터 수식·관계·롤업·자동 번호까지 속성 21종. 줄 하나하나가 페이지로 열리고, 거르기·정렬·찾기는 보기마다 따로 저장돼요.</p>
+        <div class="views"><span>▦ 표</span><span>▥ 보드</span><span>☰ 목록</span><span>▣ 갤러리</span><span>📅 캘린더</span></div></div>
+      <div class="feat"><div class="ico">🔍</div><h3>검색 · 휴지통</h3><p>Ctrl+K로 어디서든 찾고, 지운 페이지는 휴지통에서 다시 꺼내요.</p></div>
+      <div class="feat"><div class="ico">👥</div><h3>개인 공간 · 팀 공간</h3><p>내 공간은 나만, 팀 공간은 초대한 사람과 함께. 초대 링크 하나로 가족이나 팀을 불러요.</p></div>
+      <div class="feat"><div class="ico">🤖</div><h3>Claude 연결</h3><p>Claude 앱이나 Claude Code에 Moa를 연결하면 말로 페이지를 쓰고, 데이터베이스와 일정을 정리해요.</p></div>
+      <div class="feat"><div class="ico">🏠</div><h3>내 서버에 저장</h3><p>자료는 거실의 미니 PC에 저장되고 매일 새벽 백업돼요. 밝은 화면과 어두운 화면 모두 지원해요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Database</div>
+    <h2>표 하나로 시작해서<br>나만의 도구로.</h2>
+    <p class="secLead">읽을 책, 가계부, 여행 준비, 좋아하는 아이돌 정리까지. 속성을 고르고 보기만 바꾸면 같은 자료가 표가 되고, 카드가 되고, 달력이 돼요.</p>
+    <div class="shots">
+      <div><div class="shot"><div class="bar"><i></i><i></i><i></i><span>moa.mahalab.net — 데이터베이스 (예시)</span></div><img src="img/shots/moa_db.jpg" alt="Moa 데이터베이스 표 보기: 이름, 영문, 역할, 생일, 국적 속성" loading="lazy"></div>
+        <p class="cap">선택·다중 선택은 색깔 태그로, 날짜는 요일까지. 나이는 수식이 알아서 계산해요.</p></div>
+      <div><div class="shot"><div class="bar"><i></i><i></i><i></i><span>줄을 페이지로 열기</span></div><img src="img/shots/moa_row.jpg" alt="Moa에서 데이터베이스 줄을 페이지로 연 화면" loading="lazy"></div>
+        <p class="cap">줄을 열면 위에는 속성, 아래에는 자유롭게 쓰는 글과 사진.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Claude × Moa</div>
+    <h2>말하면,<br>Claude가 정리해요.</h2>
+    <p class="secLead">Moa 설정에서 나만의 연결 열쇠를 만들어 Claude에 붙이면 끝. 가족이나 팀원도 각자 자기 Claude를 연결해서, 자기가 들어가 있는 공간에만 쓸 수 있어요.</p>
+    <div class="claude">
+      <div class="chat">
+        <div class="bub me">Moa에 오늘 회의 내용 정리해서 페이지로 써 줘</div>
+        <div class="bub ai"><small>Moa · 페이지 만들기</small>'12월 13일 회의' 페이지를 만들었어요. 결정 사항 3개와 할 일 체크리스트를 넣었어요.</div>
+        <div class="bub me">읽을 책 데이터베이스에 코스모스 넣고 상태는 진행 중으로</div>
+        <div class="bub ai"><small>Moa · 줄 더하기</small>넣었어요. 분류에 '과학' 선택지가 없어서 새로 만들었어요.</div>
+      </div>
+      <ul class="tools">
+        <li><b>🔍 찾기·읽기</b><span>글·데이터베이스·할 일·일정을 찾고 요약해요</span></li>
+        <li><b>📝 페이지 쓰기</b><span>새로 쓰기, 이어 쓰기, 통째로 바꾸기 (마크다운 그대로)</span></li>
+        <li><b>▦ 데이터베이스</b><span>속성과 함께 만들고, 줄을 더하고 고쳐요</span></li>
+        <li><b>✅ 할 일 · 📅 일정</b><span>보고, 더하고, 끝냄 표시까지</span></li>
+        <li><b>👥 공간</b><span>개인 공간과 팀 공간을 골라서 써요</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Making of</div>
+    <h2>노트 도구를<br>직접 만들었어요.</h2>
+    <p class="secLead">쓰던 노트 앱의 편한 점은 살리고, 자료는 내 손에 두고 싶었어요. 작은 미니 PC 하나로 시작했어요.</p>
+    <div class="tl">
+      <div class="it big"><div class="d">2026.12.12</div><h4>첫 버전</h4><p>블록 편집, 할 일, 사진·파일, 표, 캘린더, 검색, 휴지통. 미니 PC의 PocketBase 서버를 Cloudflare Tunnel로 moa.mahalab.net에 연결했어요.</p></div>
+      <div class="it"><div class="d">2026.12.12</div><h4>유리 · 파스텔 디자인과 안드로이드 앱</h4><p>흐린 유리 카드와 은은한 그라데이션으로 새 옷을 입고, 영스토어로 받는 안드로이드 앱이 생겼어요.</p></div>
+      <div class="it big"><div class="d">2026.12.13</div><h4>여러 명 · 팀</h4><p>초대 코드로 가입, 개인·팀 공간, 팀 초대와 내보내기. 따로 문지기 없이 Moa 로그인만으로 들어와요.</p></div>
+      <div class="it big"><div class="d">2026.12.13</div><h4>노션식 데이터베이스</h4><p>속성 21종, 보기 5종, 거르기·정렬, 줄을 페이지로 열기.</p></div>
+      <div class="it"><div class="d">2026.12.13</div><h4>Claude 연결 · Windows 앱</h4><p>개인 열쇠로 Claude가 Moa를 읽고 쓰게 했어요. 브라우저 없이 쓰는 Windows 프로그램도 나왔어요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Built with</div>
+    <h2>만든 방법</h2>
+    <div class="stack"><span><b>서버</b>PocketBase · 미니 PC (N100)</span><span><b>연결</b>Cloudflare Tunnel</span><span><b>편집기</b>Editor.js</span><span><b>화면</b>HTML · JavaScript</span><span><b>Claude</b>MCP</span><span><b>앱</b>Android WebView · Windows WebView2</span></div>
+  </section>
+
+  <section>
+    <div class="kicker">More from maha lab</div>
+    <h2>다른 제품</h2>
+    <div class="others">
+      <a href="mapory.html"><div class="e">🗺️</div><b>Mapory</b><span>안개가 걷히는 지도 일기장</span></a>
+      <a href="mongle.html"><div class="e">🫧</div><b>몽글 디펜스</b><span>귀여운 타워 디펜스</span></a>
+      <a href="siege.html"><div class="e">⚔️</div><b>빛과 어둠의 전장</b><span>3D 공성전</span></a>
+      <a href="store.html"><div class="e">📦</div><b>영스토어</b><span>가족 앱스토어</span></a>
+    </div>
+  </section>
+
+  <footer><span>© 2026 maha lab</span><a href="../">← maha lab 홈으로</a></footer>
+</main>
+</body>
+</html>
