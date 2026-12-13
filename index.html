@@ -106,7 +106,9 @@
   .card .go { margin-top: 22px; align-self: flex-start; }
   .c-mapory { grid-column: span 4; min-height: 380px; }
   .c-moa { grid-column: span 2; }
-  .c-g1, .c-g2, .c-store { grid-column: span 2; }
+  .c-g1, .c-g2, .c-call { grid-column: span 2; }
+  .c-store { grid-column: span 6; }
+  .c-call::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(240px 180px at 85% 0%, rgba(52,199,89,.2), transparent 70%); }
   .c-mapory::before { content: ""; position: absolute; inset: 0; pointer-events: none;
      background: radial-gradient(420px 260px at 85% 85%, rgba(245,176,65,.20), transparent 70%); }
   .fog { position: absolute; right: -40px; bottom: -40px; width: 380px; height: 260px; opacity: .9; pointer-events: none; }
@@ -155,7 +157,7 @@
     .stats { grid-template-columns: repeat(2, 1fr); }
     .stat:nth-child(3) { border-left: 0; } .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
     .bento { grid-template-columns: 1fr; }
-    .c-mapory, .c-moa, .c-g1, .c-g2, .c-store { grid-column: auto; }
+    .c-mapory, .c-moa, .c-g1, .c-g2, .c-store, .c-call { grid-column: auto; }
     .principles { grid-template-columns: 1fr; }
     .server { grid-template-columns: 1fr; }
     nav .links { display: none; }
@@ -279,7 +281,7 @@
   </header>
 
   <div class="stats rv">
-    <div class="stat"><div class="n">5</div><div class="l">만든 제품</div></div>
+    <div class="stat"><div class="n">6</div><div class="l">만든 제품</div></div>
     <div class="stat"><div class="n">50<small>+</small></div><div class="l">Mapory 업데이트</div></div>
     <div class="stat"><div class="n">7<small>W</small></div><div class="l">서버 평균 전력</div></div>
     <div class="stat"><div class="n">24<small>/7</small></div><div class="l">집에서 돌아가는 연구실</div></div>
@@ -320,6 +322,14 @@
         </div>
         <p class="small">📱 안드로이드는 영스토어에서 설치 · Windows 10·11용 설치 파일을 열 때 'PC 보호' 창이 뜨면 <b>추가 정보 → 실행</b>을 눌러 주세요.</p>
         <a class="more" href="apps/moa.html">자세히 보기 →</a>
+      </article>
+
+      <article class="card c-call rv">
+        <div class="top"><span class="badge live">● LIVE</span><span class="cat">Android</span></div>
+        <div class="emoji">📞</div>
+        <h3>통화노트</h3>
+        <p>통화를 글로 바꾸고 요약해 주는 통화 비서. AI가 찾은 할 일 중 진짜만 골라 할 일이나 Moa 캘린더에 넣어요.</p>
+        <a class="more" href="apps/callnote.html">자세히 보기 →</a>
       </article>
 
       <article class="card c-g1 rv">
